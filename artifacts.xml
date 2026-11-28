@@ -2,7 +2,7 @@
 <?artifactRepository version='1.1.0'?>
 <repository name='file:/home/runner/work/spotbugs/spotbugs/eclipsePlugin/build/site/eclipse-daily/ - artifacts' type='org.eclipse.equinox.p2.artifact.repository.simpleRepository' version='1'>
   <properties size='2'>
-    <property name='p2.timestamp' value='1795766095773'/>
+    <property name='p2.timestamp' value='1795907049713'/>
     <property name='p2.compressed' value='false'/>
   </properties>
   <mappings size='3'>
@@ -11,21 +11,21 @@
     <rule filter='(&amp; (classifier=org.eclipse.update.feature))' output='${repoUrl}/features/${id}_${version}.jar'/>
   </mappings>
   <artifacts size='2'>
-    <artifact classifier='org.eclipse.update.feature' id='com.github.spotbugs.plugin.eclipse' version='4.10.6.202611270753-ae2ec40'>
+    <artifact classifier='osgi.bundle' id='com.github.spotbugs.plugin.eclipse' version='4.10.6.202611282302-3f14e60'>
+      <properties size='4'>
+        <property name='artifact.size' value='11015416'/>
+        <property name='download.size' value='11015416'/>
+        <property name='download.checksum.sha-512' value='a0f688214921e7fb682e18dc5f17845cd95b7ae7f6412a9bdfef45669abb63ea39a988b6f7b1ad50eb17344e91f03afbf1671f6db6a0a9b8fae9af43d15840b2'/>
+        <property name='download.checksum.sha-256' value='d777aa97b5ea67ebff84b81714b3e747ae8d8af60f65a91e5a621eb9b3ec0dd5'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='com.github.spotbugs.plugin.eclipse' version='4.10.6.202611282302-3f14e60'>
       <properties size='5'>
         <property name='artifact.size' value='2337'/>
         <property name='download.size' value='2337'/>
-        <property name='download.checksum.sha-512' value='d943a3bc9597f762843f6b2ff4173c2c97a8f082ef5255432c52941d89565512ae9e4d28ca58b338f4c3472df62eb5388e098a8325f95943759ae5bc0167c15c'/>
-        <property name='download.checksum.sha-256' value='e91660d069104e0296e6e7b23d2539a486e2b1234c90b7bf2bf4231949bd97cb'/>
+        <property name='download.checksum.sha-512' value='8148d6d082d293b79f03e24272aac97e58de309ccb36e75927ac1978a0c5bdb74375f792a4d9e1f8f1eae1ff32fb357982e7583f1d557bccb501a55d56cfcbdc'/>
+        <property name='download.checksum.sha-256' value='4ccb461bbec1810db5fb656353540a43459bcb0c63142d687c2b25f41e7afeaa'/>
         <property name='download.contentType' value='application/zip'/>
-      </properties>
-    </artifact>
-    <artifact classifier='osgi.bundle' id='com.github.spotbugs.plugin.eclipse' version='4.10.6.202611270753-ae2ec40'>
-      <properties size='4'>
-        <property name='artifact.size' value='11015414'/>
-        <property name='download.size' value='11015414'/>
-        <property name='download.checksum.sha-512' value='8522449cf1ae75e3efd378a6aac1533c8d946045a3eaff0b802253cc93bf1e0eb7ae7b82edf0d2365246e30610c700dd0d4865d25fa733015a00b5ca54a5b293'/>
-        <property name='download.checksum.sha-256' value='6e4f79297e8466db6613b9056d6ecd87964060b4766bfda9cc5c6acc71946f10'/>
       </properties>
     </artifact>
   </artifacts>
