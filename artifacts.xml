@@ -2,7 +2,7 @@
 <?artifactRepository version='1.1.0'?>
 <repository name='file:/home/runner/work/spotbugs/spotbugs/eclipsePlugin/build/site/eclipse-daily/ - artifacts' type='org.eclipse.equinox.p2.artifact.repository.simpleRepository' version='1'>
   <properties size='2'>
-    <property name='p2.timestamp' value='1796935566278'/>
+    <property name='p2.timestamp' value='1797199075417'/>
     <property name='p2.compressed' value='false'/>
   </properties>
   <mappings size='3'>
@@ -11,21 +11,21 @@
     <rule filter='(&amp; (classifier=org.eclipse.update.feature))' output='${repoUrl}/features/${id}_${version}.jar'/>
   </mappings>
   <artifacts size='2'>
-    <artifact classifier='org.eclipse.update.feature' id='com.github.spotbugs.plugin.eclipse' version='4.10.6.202612102045-19a2e2c'>
+    <artifact classifier='org.eclipse.update.feature' id='com.github.spotbugs.plugin.eclipse' version='4.10.6.202612132157-dacbc4f'>
       <properties size='5'>
         <property name='artifact.size' value='2337'/>
         <property name='download.size' value='2337'/>
-        <property name='download.checksum.sha-512' value='572504ecaf14c2172bf695620329dc7b2820538d2d9db99fa16974d7abc004021e60236eae43c8b04e27d5852609282246322b9ea9aaa7a2de9a4e34bd6e0436'/>
-        <property name='download.checksum.sha-256' value='f3d0c0aef9497d5e6bafb0beb5a58b6486456e5d07686d3f07613a22880a3e28'/>
+        <property name='download.checksum.sha-512' value='a885d67bd7f219cfa0333de54b97571f7971ce2edab95dcb47b171a1fcb099d81e7c587e6e9807da0abb46d1b43adc378d4b84cd87fbf7f0ee83ecfd5b3fef4f'/>
+        <property name='download.checksum.sha-256' value='07c63d9642dade612801b380fe27e973890b5e2812c3729ef0fedc7293dbb05e'/>
         <property name='download.contentType' value='application/zip'/>
       </properties>
     </artifact>
-    <artifact classifier='osgi.bundle' id='com.github.spotbugs.plugin.eclipse' version='4.10.6.202612102045-19a2e2c'>
+    <artifact classifier='osgi.bundle' id='com.github.spotbugs.plugin.eclipse' version='4.10.6.202612132157-dacbc4f'>
       <properties size='4'>
-        <property name='artifact.size' value='11020719'/>
-        <property name='download.size' value='11020719'/>
-        <property name='download.checksum.sha-512' value='3ee03c6c0c82b7a1304ccf275f733be12122b305bbb629ae6bbb171030c589640f35cafe936187a96e0fc00e3a6c8b4dcf4357b0ebe259a3308735cfafc2c42a'/>
-        <property name='download.checksum.sha-256' value='4c9bfd9dd10e9e63c184765590b7da91ce5c77ae6842d38f0b32cc0833d6edac'/>
+        <property name='artifact.size' value='11020721'/>
+        <property name='download.size' value='11020721'/>
+        <property name='download.checksum.sha-512' value='078ddde8860b8e750a7c2b49c22d7fe71dff639287a0ff77f9049d722db7e50882cd6d7254e51f43e5fd98a5b8737eb3015d7e67f39833f50808f5de0084eaa8'/>
+        <property name='download.checksum.sha-256' value='143fd4ffc4735b150cf049c514083621af3ec908c45680148643e26f59b9fe3e'/>
       </properties>
     </artifact>
   </artifacts>
