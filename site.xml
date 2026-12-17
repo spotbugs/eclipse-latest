@@ -5,9 +5,9 @@
       Eclipse update site for SpotBugs.
    </description>
 
-   <feature url="features/com.github.spotbugs.plugin.eclipse_4.10.6.202612160003-3c09c4a.jar"
+   <feature url="features/com.github.spotbugs.plugin.eclipse_4.10.6.202612170210-e146b4a.jar"
             id="com.github.spotbugs.plugin.eclipse"
-            version="4.10.6.202612160003-3c09c4a">
+            version="4.10.6.202612170210-e146b4a">
       <category name="SpotBugs"/>
    </feature>
 
